@@ -20,6 +20,6 @@ from django.contrib import admin
 from django.urls import path, include
 
 urlpatterns = [
-    path('drishti_pateint/admin/', admin.site.urls),
-    path("drishti_pateint/api/",include("pateintApp.urls")),
-]+ static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)
+    path('bringmycare_pateint/admin/', admin.site.urls),
+    path("bringmycare_pateint/api/", include("pateintApp.urls")),
+] + static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)

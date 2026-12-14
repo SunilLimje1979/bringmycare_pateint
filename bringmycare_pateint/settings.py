@@ -52,7 +52,7 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
-ROOT_URLCONF = 'drishti_pateint.urls'
+ROOT_URLCONF = 'bringmycare_pateint.urls'
 
 TEMPLATES = [
     {
@@ -70,7 +70,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'drishti_pateint.wsgi.application'
+WSGI_APPLICATION = 'bringmycare_pateint.wsgi.application'
 
 
 # Database
@@ -124,10 +124,11 @@ USE_I18N = True
 
 USE_TZ = True
 
-STATIC_URL = '/drishti_pateint/static/'
+STATIC_URL = '/bringmycare_pateint/static/'
 STATICFILES_DIRS = [
-    BASE_DIR / "drishti_pateint/static"
+    BASE_DIR / "bringmycare_pateint/static"
 ]
+
 
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/5.0/howto/static-files/
