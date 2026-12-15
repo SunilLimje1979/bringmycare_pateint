@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-s_()h7v%c9!n*anadl$z+eybv9p9yub-577gd4pk8en(9u78tz
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["*","drishtis.app"]
+ALLOWED_HOSTS = ["*","drishtis.app","bringmycare.app"]
 
 
 # Application definition
