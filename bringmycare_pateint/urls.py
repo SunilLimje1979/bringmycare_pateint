@@ -21,5 +21,5 @@ from django.urls import path, include
 
 urlpatterns = [
     path('bringmycare_pateint/admin/', admin.site.urls),
-    path("api/", include("pateintApp.urls")),
+    path("pateint/api/", include("pateintApp.urls")),
 ] + static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)
